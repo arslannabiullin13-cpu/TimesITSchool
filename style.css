@@ -1,0 +1,523 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.all-title{
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 40px;
+    color: navy;
+}
+
+/* HEADER PART */
+
+nav {
+    display: flex;
+    gap: 40px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    padding: 10px;
+    transition: 0.5s ease;
+}
+
+nav a:hover {
+    color: white;
+    background: navy;
+    padding: 10px;
+    transform: scale(1.1);
+    transition: 0.5s ease;
+}
+
+.lang-part {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.lang-part p {
+    font-size: 25px;
+}
+
+.logo-name {
+    font-size: 1.7rem;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.logo-part {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-part img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* HEADER PART END*/
+
+/* HERO SECTION START */
+
+.hero {
+
+    background-image: url("https://times-school.uz/img/banner.jpg");
+    background-size: cover;
+
+    padding-top: 20rem;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.hero-h1 {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 3.5rem;
+    color: white;
+    text-shadow: 5px 5px 18px black
+}
+
+.hero-btns a {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    background: navy;
+    width: 25rem;
+    height: 80px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HERO SECTION END */
+
+/* SOCIAL SECTION START */
+
+.social-btns-part {
+    display: flex;
+    justify-content: right;
+}
+
+.social-btns {
+    display: flex;
+    background-color: navy;
+    gap: 30px;
+    padding: 20px 40px;
+    border-radius: 60px;
+    border: 2px solid blue;
+}
+
+.social-btns-inner p {
+    color: white;
+    font-size: 20px;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    padding-left: 40px;
+    text-shadow: 5px 5px 5px black
+}
+
+.social-btns div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.social-btns div:hover {
+    border-radius: 15px;
+    background-color: blue;
+    transition: 0.3s;
+}
+
+/* SOCIAL SECTION END */
+
+/* ABOUT SECTION START */
+
+.about-part img {
+    height: 600px;
+    width: 800px;
+    padding: 5.5px;
+}
+
+.about-part p {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 1px;
+    line-height: 1.4;
+}
+
+.about-part div {
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    gap: 15px;
+}
+
+/* CHOOSE SECTION START */
+
+.choose-cards-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-family: "Raleway", sans-serif;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px;
+    text-align: center;
+}
+
+.choose-card {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 450px;
+    border: 1px solid navy;
+    border-radius: 15px;
+    align-items: center;
+    padding: 30px;
+}
+
+.choose-card h1 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    padding-top: 50px;
+}
+
+.choose-card p {
+    text-align: center;
+    padding-top: 50px;
+    letter-spacing: 2px;
+    font-size: 18px;
+}
+
+.choose-card img {
+    height: 100px;
+    width: 100px;
+}
+
+/* CHOOSE SECTION END */
+
+/* COURSES SECTION START */
+
+.courses-cards-line{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.courses-card {
+    height: 370px;
+    width: 470px;
+    border-radius: 15px;
+}
+
+.courses-card a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+
+.c-1 {
+    background: url(https://times-school.uz/img/s1.jpg);
+}
+
+.c-2 {
+    background: url(https://times-school.uz/img/s2.jpg);
+}
+
+.c-3 {
+    background: url(https://times-school.uz/img/s3.jpg);
+}
+
+.c-4 {
+    background: url(https://times-school.uz/img/s4.jpg);
+}
+
+.c-5 {
+    background: url(https://times-school.uz/img/s5.jpg);
+}
+
+.c-6 {
+    background: url(https://times-school.uz/img/s6.jpg);
+}
+
+.courses-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.courses-btn button {
+    height: 80px;
+    width: 500px;
+    background-color: navy;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* COURSES SECTION END */
+
+/* TEAM SECTION START */
+
+.team-p {
+    text-align: center;
+    font-family: "Raleway", sans-serif;
+    font-size: 25px;
+    margin: 0 20px;
+}
+
+.team-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 50px 0 7%;
+    border: 2px solid navy;
+    border-radius: 20px;
+    margin: 30px;
+    font-family: "Raleway", sans-serif;
+    gap: 7%;
+}
+
+.team-card-content {
+    padding: 0px 72px 61px 0px;
+}
+
+.team-card h1 {
+    font-size: 40px;
+    color: #353535;
+}
+
+.team-inner-p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.team-job {
+    font-size: 25px;
+    background-color: navy;
+    color: white;
+    display: inline-block;
+    padding: 10px 15px;
+    margin: 20px 0;
+}
+
+.team-card img {
+    width: 290px;
+    height: 514px;
+}
+
+/* TEAM SECTION END */
+
+/* RESULTS STUDENTS SECTION START */
+
+.result-banner {
+    display: flex;
+    justify-content: space-between;
+    font-family: "Raleway", sans-serif;
+    background-color: navy;
+    color: white;
+    margin: 30px;
+    padding: 100px 20px 20px 20px;
+    border-radius: 20px;
+}
+
+.res-right {
+    font-size: 3rem;
+    line-height: 1.5;
+    padding-right: 30px;
+}
+
+.res-right p {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.res-left h1 {
+    font-size: 3.3rem;
+}
+
+.res-left p {
+    font-size: 3.3rem;
+}
+
+.res-left {
+    display: flex;
+    gap: 15px;
+}
+
+.res-left img {
+    width: 350px;
+    height: 500px;
+}
+
+/* RESULTS STUDENTS SECTION END */
+
+/* ADDRES SECTION START */
+
+.address-part {
+    font-family: "Raleway", "sans-serif";
+}
+
+.address-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.ad-left span {
+    font-weight: bold;
+}
+
+.ad-left {
+    border-left: 2px solid black;
+    padding: 0 20px;
+}
+
+.ad-left h1 {
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    color: navy;
+    text-align: center;
+}
+
+.ad-right {
+    display: flex;
+}
+
+.ad-right h2 {
+    writing-mode: vertical-lr;
+    background-color: navy;
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+
+.ad-bigger {
+    font-size: 2rem;
+}
+
+.ad-smaller {
+    font-size: 1.5rem;
+}
+
+/* ADDRES SECTION END */
+
+/* END SECTION START */
+
+.end-part {
+    display: flex;
+    background-color: navy;
+    justify-content: space-between;
+    font-family: "Raleway", "sans-serif";
+    color: white;
+    padding:70px 10px;
+}
+
+.logo-part-footer img {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+}
+
+.end-part p {
+    font-family: "Raleway", "sans-serif";
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    padding: 0 0 0 15px;
+}
+
+.end-part h2 {
+    font-size: 30px;
+}
+
+.logo-part-footer {
+    display: flex;
+}
+
+.left-part {
+    font-size: 20px;
+}
+
+.end-part ul {
+    list-style: none;
+}
+
+.center-part {  
+
+}
+
+.end-social {
+    display: flex;
+    gap: 20px;
+}
+
+.center-part img {
+    height: 40px;
+    width: 40px;
+}
+
+.center-part li {
+    display: flex;
+    align-items: center;
+}
+
+/* END SECTION END */
